@@ -1,6 +1,6 @@
 {
  "mod": "FotG_2",
- "version": "2.0.2",
+ "version": "2.0.5",
  "legacy": {
   "FG_Core.7z": "9e53fd35aa8434684b411cb4b39af355a28f631ed8b1c9dee2bf149e6b325118",
   "FG_Effects.7z": "4fa67f9d3c8fc74d0085f4c3e73908cc7fd2f56d983407a35676f8ec1512e0bc",
@@ -17,14 +17,14 @@
  "archives": [
   {
    "name": "FG_Core.7z",
-   "size": 946298,
-   "sha256": "9b7de6132113accc53182a7d6fe0d291920838c2211e91df6bc9430947cf356a",
+   "size": 967450,
+   "sha256": "17d57adb4491e027dd037cc8155a65d81a38856eb96e13d73259b71567315d40",
    "urls": [
-    "https://cf.fsnebula.org/storage/9b/7d/e6132113accc53182a7d6fe0d291920838c2211e91df6bc9430947cf356a",
-    "https://dl.fsnebula.org/storage/9b/7d/e6132113accc53182a7d6fe0d291920838c2211e91df6bc9430947cf356a",
-    "https://hestia.feralhosting.com/discovery/nebula/9b/7d/e6132113accc53182a7d6fe0d291920838c2211e91df6bc9430947cf356a"
+    "https://cf.fsnebula.org/storage/17/d5/7adb4491e027dd037cc8155a65d81a38856eb96e13d73259b71567315d40",
+    "https://dl.fsnebula.org/storage/17/d5/7adb4491e027dd037cc8155a65d81a38856eb96e13d73259b71567315d40",
+    "https://hestia.feralhosting.com/discovery/nebula/17/d5/7adb4491e027dd037cc8155a65d81a38856eb96e13d73259b71567315d40"
    ],
-   "unpacked": 9714101,
+   "unpacked": 9894867,
    "installed": 9722653
   },
   {
@@ -45,93 +45,89 @@
   },
   {
    "name": "FG_Maps1.7z",
-   "size": 395065905,
-   "sha256": "29547bd33898e328dc176235afb21026cf08974468b21b54dd724ba313984769",
+   "size": 405103958,
+   "sha256": "639c6ad5ce068e91e60db87c7ebcfed33ebce60efc59fd30b1124f447092574f",
    "urls": [
-    "https://cf.fsnebula.org/storage/29/54/7bd33898e328dc176235afb21026cf08974468b21b54dd724ba313984769",
-    "https://dl.fsnebula.org/storage/29/54/7bd33898e328dc176235afb21026cf08974468b21b54dd724ba313984769",
-    "https://hestia.feralhosting.com/discovery/nebula/29/54/7bd33898e328dc176235afb21026cf08974468b21b54dd724ba313984769"
+    "https://cf.fsnebula.org/storage/63/9c/6ad5ce068e91e60db87c7ebcfed33ebce60efc59fd30b1124f447092574f",
+    "https://dl.fsnebula.org/storage/63/9c/6ad5ce068e91e60db87c7ebcfed33ebce60efc59fd30b1124f447092574f",
+    "https://hestia.feralhosting.com/discovery/nebula/63/9c/6ad5ce068e91e60db87c7ebcfed33ebce60efc59fd30b1124f447092574f"
    ],
-   "unpacked": 1288410040,
-   "accept": [
-    "77f1252ecb2ced1963c2ebc8b90b6831021d9fb75631efa55a25defcdc5b7562",
-    "fd335af7e091d330a2abdfc66ce2de8dd219f4188cd4ca591d9dc321e93ed954"
-   ],
+   "unpacked": 1324062472,
    "installed": 602650680
   },
   {
    "name": "FG_Maps2.7z",
-   "size": 215465624,
-   "sha256": "aca9ce151d970ed14b270ee28ac3fd545365464205326e85812bef06ddd42308",
+   "size": 215465626,
+   "sha256": "22a88737275d23a910389ba9a109d4595f2fa9c0e5a764892b8c8ef483341ce9",
    "urls": [
-    "https://cf.fsnebula.org/storage/ac/a9/ce151d970ed14b270ee28ac3fd545365464205326e85812bef06ddd42308",
-    "https://dl.fsnebula.org/storage/ac/a9/ce151d970ed14b270ee28ac3fd545365464205326e85812bef06ddd42308",
-    "https://hestia.feralhosting.com/discovery/nebula/ac/a9/ce151d970ed14b270ee28ac3fd545365464205326e85812bef06ddd42308"
+    "https://cf.fsnebula.org/storage/22/a8/8737275d23a910389ba9a109d4595f2fa9c0e5a764892b8c8ef483341ce9",
+    "https://dl.fsnebula.org/storage/22/a8/8737275d23a910389ba9a109d4595f2fa9c0e5a764892b8c8ef483341ce9",
+    "https://hestia.feralhosting.com/discovery/nebula/22/a8/8737275d23a910389ba9a109d4595f2fa9c0e5a764892b8c8ef483341ce9"
    ],
    "unpacked": 1250544353,
    "accept": [
     "59ebc0af52cfc4952abf634797cc575a15ecc7f1e3d7e80bcb6d231a5610f7f4",
-    "d5315502c5f6f3f5e61b1cd49f3f1d26f2cc0bb87636b5a734a075d1e93b9827"
+    "d5315502c5f6f3f5e61b1cd49f3f1d26f2cc0bb87636b5a734a075d1e93b9827",
+    "aca9ce151d970ed14b270ee28ac3fd545365464205326e85812bef06ddd42308"
    ],
    "installed": 319417285
   },
   {
    "name": "FG_Maps3.7z",
-   "size": 414260623,
-   "sha256": "d98868db12f5c2adb56a641e885f3729f3413e102e200ad1fab0793eff6e3c93",
+   "size": 414260625,
+   "sha256": "9818d6766058e22b7345e2ab08823954f5956ad5597602a348930fbd4eefb80c",
    "urls": [
-    "https://cf.fsnebula.org/storage/d9/88/68db12f5c2adb56a641e885f3729f3413e102e200ad1fab0793eff6e3c93",
-    "https://dl.fsnebula.org/storage/d9/88/68db12f5c2adb56a641e885f3729f3413e102e200ad1fab0793eff6e3c93",
-    "https://hestia.feralhosting.com/discovery/nebula/d9/88/68db12f5c2adb56a641e885f3729f3413e102e200ad1fab0793eff6e3c93"
+    "https://cf.fsnebula.org/storage/98/18/d6766058e22b7345e2ab08823954f5956ad5597602a348930fbd4eefb80c",
+    "https://dl.fsnebula.org/storage/98/18/d6766058e22b7345e2ab08823954f5956ad5597602a348930fbd4eefb80c",
+    "https://hestia.feralhosting.com/discovery/nebula/98/18/d6766058e22b7345e2ab08823954f5956ad5597602a348930fbd4eefb80c"
    ],
    "unpacked": 1476982188,
    "accept": [
     "208db3ac51a575ef21c5be9a1979e666fb06cdbd0c0926116e87758c829b2ef1",
-    "bc08a1b655d84b655f81cc01bb269f61549c18a24849b2fa3a3811a0b669853f"
+    "bc08a1b655d84b655f81cc01bb269f61549c18a24849b2fa3a3811a0b669853f",
+    "d98868db12f5c2adb56a641e885f3729f3413e102e200ad1fab0793eff6e3c93"
    ],
    "installed": 440993824
   },
   {
    "name": "FG_Maps4.7z",
-   "size": 431474295,
-   "sha256": "01115973d19fc060b4ffc47d19ce33f8a609a5773b2cd60d7e9172c3c43f5d4a",
+   "size": 444507717,
+   "sha256": "a2fe0a090fd743a8dc762f344e5a2061ab523f0c40489e483c8c584746f8c803",
    "urls": [
-    "https://cf.fsnebula.org/storage/01/11/5973d19fc060b4ffc47d19ce33f8a609a5773b2cd60d7e9172c3c43f5d4a",
-    "https://dl.fsnebula.org/storage/01/11/5973d19fc060b4ffc47d19ce33f8a609a5773b2cd60d7e9172c3c43f5d4a",
-    "https://hestia.feralhosting.com/discovery/nebula/01/11/5973d19fc060b4ffc47d19ce33f8a609a5773b2cd60d7e9172c3c43f5d4a"
+    "https://cf.fsnebula.org/storage/a2/fe/0a090fd743a8dc762f344e5a2061ab523f0c40489e483c8c584746f8c803",
+    "https://dl.fsnebula.org/storage/a2/fe/0a090fd743a8dc762f344e5a2061ab523f0c40489e483c8c584746f8c803",
+    "https://hestia.feralhosting.com/discovery/nebula/a2/fe/0a090fd743a8dc762f344e5a2061ab523f0c40489e483c8c584746f8c803"
    ],
-   "unpacked": 1814959264,
-   "accept": [
-    "54d8b24f606af28df2868d1d3c1582e889cad6ae8cc22a5a65e2ebaff34e3a54"
-   ],
+   "unpacked": 1926635352,
    "installed": 833506400
   },
   {
    "name": "FG_Maps5.7z",
-   "size": 491242039,
-   "sha256": "64b449009e720dbccbe07cb2acbef1d517c702bc4171806bab5e1d0f5423e340",
+   "size": 491242041,
+   "sha256": "aace97df11d9d17ba31729403e2bf2318e8c6d4c4f27314253cc0abacb8c7b82",
    "urls": [
-    "https://cf.fsnebula.org/storage/64/b4/49009e720dbccbe07cb2acbef1d517c702bc4171806bab5e1d0f5423e340",
-    "https://dl.fsnebula.org/storage/64/b4/49009e720dbccbe07cb2acbef1d517c702bc4171806bab5e1d0f5423e340",
-    "https://hestia.feralhosting.com/discovery/nebula/64/b4/49009e720dbccbe07cb2acbef1d517c702bc4171806bab5e1d0f5423e340"
+    "https://cf.fsnebula.org/storage/aa/ce/97df11d9d17ba31729403e2bf2318e8c6d4c4f27314253cc0abacb8c7b82",
+    "https://dl.fsnebula.org/storage/aa/ce/97df11d9d17ba31729403e2bf2318e8c6d4c4f27314253cc0abacb8c7b82",
+    "https://hestia.feralhosting.com/discovery/nebula/aa/ce/97df11d9d17ba31729403e2bf2318e8c6d4c4f27314253cc0abacb8c7b82"
    ],
    "unpacked": 1554795434,
    "accept": [
     "397020b8f286ae1d70b47471737d74cf3475f00e0c747ae66b922eccf6cf4093",
-    "7f7d3511a5f4b532200d32b55b89481054ec5a1177d0a8175f05d830ebb7edbf"
+    "7f7d3511a5f4b532200d32b55b89481054ec5a1177d0a8175f05d830ebb7edbf",
+    "64b449009e720dbccbe07cb2acbef1d517c702bc4171806bab5e1d0f5423e340"
    ],
    "installed": 464289610
   },
   {
    "name": "FG_Models.7z",
-   "size": 141723561,
-   "sha256": "4c0c8878818831ad42f0ee6f6571e2d53a49e146dcf4c2196b7852fc6b8d3a96",
+   "size": 142487877,
+   "sha256": "a487e792db6af52e12cb269580053fbdd9c5d9572afa1162270d0aaefcb5e222",
    "urls": [
-    "https://cf.fsnebula.org/storage/4c/0c/8878818831ad42f0ee6f6571e2d53a49e146dcf4c2196b7852fc6b8d3a96",
-    "https://dl.fsnebula.org/storage/4c/0c/8878818831ad42f0ee6f6571e2d53a49e146dcf4c2196b7852fc6b8d3a96",
-    "https://hestia.feralhosting.com/discovery/nebula/4c/0c/8878818831ad42f0ee6f6571e2d53a49e146dcf4c2196b7852fc6b8d3a96"
+    "https://cf.fsnebula.org/storage/a4/87/e792db6af52e12cb269580053fbdd9c5d9572afa1162270d0aaefcb5e222",
+    "https://dl.fsnebula.org/storage/a4/87/e792db6af52e12cb269580053fbdd9c5d9572afa1162270d0aaefcb5e222",
+    "https://hestia.feralhosting.com/discovery/nebula/a4/87/e792db6af52e12cb269580053fbdd9c5d9572afa1162270d0aaefcb5e222"
    ],
-   "unpacked": 669911394,
+   "unpacked": 671357198,
    "installed": 669922498
   },
   {
@@ -152,34 +148,26 @@
   },
   {
    "name": "FG_SndVA.7z",
-   "size": 233215874,
-   "sha256": "b1ae654bb2e3c88f44e5621dc0a003b716cd7da503325fcd10b04f7a24f6bde9",
+   "size": 257863364,
+   "sha256": "a53f46c32968afe72dfec727e1bd38a6653465dc7d2b50b63105e8f2cf2aaec7",
    "urls": [
-    "https://cf.fsnebula.org/storage/b1/ae/654bb2e3c88f44e5621dc0a003b716cd7da503325fcd10b04f7a24f6bde9",
-    "https://dl.fsnebula.org/storage/b1/ae/654bb2e3c88f44e5621dc0a003b716cd7da503325fcd10b04f7a24f6bde9",
-    "https://hestia.feralhosting.com/discovery/nebula/b1/ae/654bb2e3c88f44e5621dc0a003b716cd7da503325fcd10b04f7a24f6bde9"
+    "https://cf.fsnebula.org/storage/a5/3f/46c32968afe72dfec727e1bd38a6653465dc7d2b50b63105e8f2cf2aaec7",
+    "https://dl.fsnebula.org/storage/a5/3f/46c32968afe72dfec727e1bd38a6653465dc7d2b50b63105e8f2cf2aaec7",
+    "https://hestia.feralhosting.com/discovery/nebula/a5/3f/46c32968afe72dfec727e1bd38a6653465dc7d2b50b63105e8f2cf2aaec7"
    ],
-   "unpacked": 276418279,
-   "accept": [
-    "8f0cc4f3e3accec8dc0822e287763dcfc3a396d135cc1c533758a57aae44f766",
-    "8584c172daa644f50e34ee9b28c7c88d1cd232deefb5f058e3f3c4e5306b9909"
-   ],
+   "unpacked": 310884293,
    "installed": 276500619
   },
   {
    "name": "FG_UI.7z",
-   "size": 81203468,
-   "sha256": "7d57b42ec06158e31caacb08a365bd8315c435218df8844be95e900be8c774e5",
+   "size": 81337884,
+   "sha256": "507e25e0e6330aa39ea6a4e956ba2d95bfc126a535dae226a617f3f7d12862aa",
    "urls": [
-    "https://cf.fsnebula.org/storage/7d/57/b42ec06158e31caacb08a365bd8315c435218df8844be95e900be8c774e5",
-    "https://dl.fsnebula.org/storage/7d/57/b42ec06158e31caacb08a365bd8315c435218df8844be95e900be8c774e5",
-    "https://hestia.feralhosting.com/discovery/nebula/7d/57/b42ec06158e31caacb08a365bd8315c435218df8844be95e900be8c774e5"
+    "https://cf.fsnebula.org/storage/50/7e/25e0e6330aa39ea6a4e956ba2d95bfc126a535dae226a617f3f7d12862aa",
+    "https://dl.fsnebula.org/storage/50/7e/25e0e6330aa39ea6a4e956ba2d95bfc126a535dae226a617f3f7d12862aa",
+    "https://hestia.feralhosting.com/discovery/nebula/50/7e/25e0e6330aa39ea6a4e956ba2d95bfc126a535dae226a617f3f7d12862aa"
    ],
-   "unpacked": 94610060,
-   "accept": [
-    "2ccef370990c6cfe7eb2ff491a179d23e3c8a6abc38d55f9ae78c9f08a85a0d3",
-    "59662e7078a0bd815130dc179aeeed4577171621220f10270c2c1ea79baec0b3"
-   ],
+   "unpacked": 94819036,
    "installed": 94764956
   }
  ]
